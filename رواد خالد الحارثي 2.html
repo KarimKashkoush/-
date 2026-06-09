@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>إذاعة القرآن الكريم - الطالب رواد خالد | مدرسة المعالي</title>
+    <!-- خط M-SABER الرسمي -->
+    <style>
+        @font-face {
+            font-family: 'M-SABER';
+            src: local('M-SABER'), local('M SABER'), local('M_SABER');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-shadow: none !important;
+        }
+        
+        body {
+            font-family: 'M-SABER', 'Tajawal', 'Cairo', 'Amiri', 'Noto Naskh Arabic', system-ui, sans-serif;
+            background: #020504;
+            /* خلفية سوداء عميقة */
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        /* حاوية رئيسية بتصميم neo-brutalism عصري */
+        
+        .neo-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: #0a0f07;
+            border-radius: 48px 48px 48px 48px;
+            overflow: hidden;
+            box-shadow: 20px 20px 0 rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 2px solid #6f9e4b;
+        }
+        /* هيدر بسيط خشن */
+        
+        .raw-header {
+            background: #030702;
+            padding: 1rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 4px solid #8bc34a;
+        }
+        
+        .logo-block {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .logo-img {
+            height: 85px;
+            width: auto;
+            background: #fff8ea;
+            border-radius: 20px;
+            padding: 6px;
+            border: 1px solid #9bc96e;
+        }
+        
+        .school-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            background: #1a2a12;
+            padding: 0.3rem 1rem;
+            border-radius: 12px;
+            color: #f3ffdb;
+            letter-spacing: 1px;
+        }
+        
+        .teacher-raw {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: #1f2a17;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+        }
+        
+        .teacher-photo {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #b9df8a;
+        }
+        
+        .teacher-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #e7ffcf;
+        }
+        /* عنوان القسم */
+        
+        .section-title {
+            text-align: center;
+            margin: 2rem 0 1rem;
+        }
+        
+        .quran-badge {
+            background: #2a4020;
+            display: inline-block;
+            padding: 0.5rem 2rem;
+            border-radius: 40px;
+            font-size: 2rem;
+            font-weight: 900;
+            color: #ffe6b3;
+            border: 1px solid #a9d46b;
+        }
+        /* المحتوى الرئيسي: تصميم أفقي جديد */
+        
+        .horizontal-layout {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 1.8rem;
+            margin: 1.5rem 2rem;
+        }
+        /* بطاقة الطالب (رواد خالد) - صورة واسم بارز */
+        
+        .student-card-raw {
+            background: #0b1208;
+            border-radius: 48px;
+            padding: 1.8rem 1rem;
+            text-align: center;
+            border: 2px solid #7aad55;
+            box-shadow: 10px 10px 0 #1f2e18;
+        }
+        
+        .student-img-raw {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #e3c68e;
+            background: #fff6e6;
+            margin-bottom: 1rem;
+        }
+        
+        .student-name-raw {
+            font-size: 2.2rem;
+            font-weight: 900;
+            background: #2f4822;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            color: #fff3cf;
+            margin-top: 0.5rem;
+        }
+        
+        .student-role {
+            margin-top: 0.6rem;
+            color: #bbdf96;
+            font-size: 1rem;
+        }
+        /* حاوية القرآن الكريم (سورة النصر) */
+        
+        .surah-box {
+            background: #0a1007;
+            border-radius: 48px;
+            padding: 2rem;
+            border: 2px solid #8bc34a;
+            box-shadow: inset 0 0 0 1px #3c5e2e, 8px 8px 0 #1f2a17;
+        }
+        
+        .surah-text {
+            font-size: 2.2rem;
+            /* حجم كبير جداً (أكثر من ضعفين) */
+            line-height: 2.5;
+            color: #fef5e2;
+            font-weight: 600;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+        /* تكبير إضافي للشاشات الكبيرة */
+        
+        @media (min-width: 1300px) {
+            .surah-text {
+                font-size: 2.8rem;
+            }
+        }
+        
+        @media (min-width: 1600px) {
+            .surah-text {
+                font-size: 3.2rem;
+            }
+        }
+        
+        .surah-text p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .verse-number {
+            display: inline-block;
+            background: #2f4d1f;
+            padding: 0.1rem 0.6rem;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-right: 0.5rem;
+            color: #ffefb9;
+        }
+        /* تذييل */
+        
+        .footer-raw {
+            background: #030702;
+            text-align: center;
+            padding: 1rem;
+            font-size: 1rem;
+            color: #bbdf96;
+            border-top: 2px solid #5c8542;
+            margin-top: 1rem;
+        }
+        
+        .navigation-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            text-decoration: none;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff3cf;
+            background: linear-gradient(135deg, #b8963f, #e5c46c);
+            border: 1px solid #cfb053;
+            box-shadow: 5px 5px 0 #1e2a15;
+            transition: 0.3s;
+        }
+        
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 8px 8px 0 #1e2a15;
+        }
+        
+        .next-btn {
+            background: linear-gradient(135deg, #3f7b2a, #7fcf5a);
+        }
+        
+        .prev-btn {
+            background: linear-gradient(135deg, #7b2a2a, #cf5a5a);
+        }
+        
+        @media (max-width: 850px) {
+            body {
+                padding: 1rem;
+            }
+            .horizontal-layout {
+                grid-template-columns: 1fr;
+                margin: 1rem;
+            }
+            .student-img-raw {
+                width: 160px;
+                height: 160px;
+            }
+            .student-name-raw {
+                font-size: 1.6rem;
+            }
+            .surah-text {
+                font-size: 1.5rem;
+                line-height: 2;
+            }
+            .quran-badge {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="neo-container">
+        <!-- الهيدر -->
+        <div class="raw-header">
+            <div class="logo-block">
+                <img class="logo-img" src="https://iili.io/q7lkql4.png" alt="شعار المدرسة" onerror="this.src='https://via.placeholder.com/85?text=شعار'">
+                <div class="school-title">مدرسة المعالي الإبداعية الأهلية</div>
+            </div>
+            <div class="teacher-raw">
+                <img class="teacher-photo" src="https://iili.io/qkER4yX.jpg" alt="المعلم محمد رضا" onerror="this.src='https://via.placeholder.com/60?text=MR'">
+                <span class="teacher-name">🍂 الأستاذ: محمد رضا</span>
+            </div>
+        </div>
+
+        <!-- عنوان الفقرة -->
+        <div class="section-title">
+            <div class="quran-badge">📖 فقرة القرآن الكريم 📖</div>
+            <div style="color:#b0cf8a; margin-top:0.5rem;">سورة النصر | تلاوة مباركة</div>
+        </div>
+
+        <!-- المحتوى الرئيسي: صورة الطالب + النص القرآني -->
+        <div class="horizontal-layout">
+            <!-- بطاقة الطالب رواد خالد الحارثي -->
+            <div class="student-card-raw">
+                <img class="student-img-raw" src="https://iili.io/q7mEqe1.jpg" alt="رواد خالد الحارثي" onerror="this.src='https://via.placeholder.com/220?text=رواد'">
+                <div class="student-name-raw">رواد خالد الحارثي</div>
+                <div class="student-role">🎤 قارئ فقرة القرآن الكريم - الصف الأول الابتدائي</div>
+            </div>
+
+            <!-- نص سورة النصر بخط عملاق -->
+            <div class="surah-box">
+                <div class="surah-text">
+                    <p>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+                    <p>إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ</p>
+                    <p>وَرَأَيْتَ النَّاسَ يَدْخُلُونَ<br>فِي دِينِ اللَّهِ أَفْوَاجًا</p>
+                    <p>فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ<br>إِنَّهُ كَانَ تَوَّابًا</p>
+                    <p><span class="verse-number">﴿٢٣﴾</span> سورة النصر</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-raw">
+            <p>✨ إذاعة الطالب رواد خالد الحارثي - بإشراف المعلم محمد رضا - مدرسة المعالي الإبداعية ✨</p>
+            <p>نسأل الله أن يتقبل منا ومنكم صالح الأعمال</p>
+        </div>
+
+        <div class="navigation-buttons">
+            <a href="خالد مطلق السبيعي 3.html" class="nav-btn next-btn">➡️الفقرة التالية</a>
+            <a href="مشعل شاكر النفيعي.html" class="nav-btn prev-btn">  الفقرة السابقة⬅️ </a>
+        </div>
+    </div>
+
+    <script>
+        // معالجة أخطاء الصور
+        const images = document.querySelectorAll('img');
+        images.forEach(img => {
+            img.onerror = function() {
+                if (!this.dataset.fixed) {
+                    this.dataset.fixed = 'true';
+                    this.src = 'https://via.placeholder.com/200?text=صورة';
+                }
+            };
+        });
+    </script>
+</body>
+
+</html>

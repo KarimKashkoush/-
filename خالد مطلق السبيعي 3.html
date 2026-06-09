@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>الحديث الشريف - الطالب خالد مطلق | مدرسة المعالي</title>
+    <!-- خط M-SABER -->
+    <style>
+        @font-face {
+            font-family: 'M-SABER';
+            src: local('M-SABER'), local('M SABER'), local('M_SABER');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-shadow: none !important;
+        }
+        
+        body {
+            font-family: 'M-SABER', 'Tajawal', 'Cairo', 'Amiri', 'Noto Naskh Arabic', system-ui, sans-serif;
+            background: #060b04;
+            min-height: 100vh;
+            padding: 2rem;
+            position: relative;
+        }
+        /* خلفية بنقوش إسلامية خفيفة */
+        
+        body::before {
+            content: "ﷺ ﷻ";
+            font-size: 180px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: rgba(80, 100, 50, 0.03);
+            pointer-events: none;
+            font-family: 'Amiri', serif;
+            white-space: pre;
+            z-index: 0;
+        }
+        /* حاوية رئيسية بتصميم layered */
+        
+        .hadith-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            background: #0c1308;
+            border-radius: 64px;
+            overflow: hidden;
+            box-shadow: 0 30px 40px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+            border: 1px solid #8b6b3d;
+        }
+        /* هيدر بتصميم مغاير */
+        
+        .gold-header {
+            background: #0b1007;
+            padding: 1rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 3px solid #d4af37;
+        }
+        
+        .logo-wrap {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .logo-icon {
+            height: 85px;
+            width: auto;
+            background: #fef5e6;
+            border-radius: 28px;
+            padding: 6px;
+            border: 1px solid #c2a15b;
+        }
+        
+        .school-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            background: #1f2a12;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            color: #f7e6b5;
+        }
+        
+        .teacher-card {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: #1f2a12;
+            padding: 0.3rem 1.2rem;
+            border-radius: 50px;
+            border: 1px solid #b8933b;
+        }
+        
+        .teacher-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #dbb45c;
+        }
+        
+        .teacher-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #ffe1a0;
+        }
+        /* عنوان الفقرة */
+        
+        .section-title {
+            text-align: center;
+            margin: 2rem 0 1rem;
+        }
+        
+        .hadith-badge {
+            background: #2c381f;
+            display: inline-block;
+            padding: 0.4rem 2rem;
+            border-radius: 60px;
+            font-size: 2rem;
+            font-weight: 900;
+            color: #f3d572;
+            border: 1px solid #cfb053;
+        }
+        /* شبكة حديثة (grid مع مناطق متداخلة) */
+        
+        .layered-grid {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 2rem;
+            margin: 1.8rem 2rem;
+        }
+        /* بطاقة الطالب خالد مطلق - تصميم خشبي أنيق */
+        
+        .student-card {
+            background: #0f160b;
+            border-radius: 48px;
+            padding: 1.8rem 1rem;
+            text-align: center;
+            border: 1px solid #b3883b;
+            box-shadow: 12px 12px 0 #1f2a14;
+        }
+        
+        .student-img {
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #e7c880;
+            background: #fff9ec;
+            margin-bottom: 1rem;
+        }
+        
+        .student-name {
+            font-size: 2rem;
+            font-weight: 900;
+            background: #2a3d1c;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            color: #fff0bc;
+            margin-top: 0.5rem;
+        }
+        
+        .student-role {
+            margin-top: 0.6rem;
+            color: #d7bc7a;
+            font-size: 1rem;
+        }
+        /* حاوية الحديث الشريف (خط عملاق) */
+        
+        .hadith-box {
+            background: #0b1107;
+            border-radius: 48px;
+            padding: 2rem;
+            border: 1px solid #dbb151;
+            box-shadow: inset 0 0 0 2px #2f3d21, 10px 10px 0 #1e2a15;
+        }
+        
+        .hadith-text {
+            font-size: 2.2rem;
+            /* حجم كبير جداً (أكثر من ضعفين) */
+            line-height: 2.6;
+            color: #fff8e7;
+            font-weight: 600;
+            text-align: center;
+        }
+        /* تكبير إضافي للشاشات الكبيرة */
+        
+        @media (min-width: 1300px) {
+            .hadith-text {
+                font-size: 2.8rem;
+            }
+        }
+        
+        @media (min-width: 1600px) {
+            .hadith-text {
+                font-size: 3.2rem;
+            }
+        }
+        
+        .hadith-text p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .salam-icon {
+            font-size: 2rem;
+            color: #e8c47a;
+        }
+        
+        .reference {
+            margin-top: 1rem;
+            font-size: 1.4rem;
+            color: #cfaa62;
+            border-top: 1px dashed #6f884d;
+            display: inline-block;
+            padding-top: 0.5rem;
+        }
+        /* تذييل */
+        
+        .footer-gold {
+            background: #0b1007;
+            text-align: center;
+            padding: 1rem;
+            font-size: 1rem;
+            color: #cfb069;
+            border-top: 1px solid #7a622c;
+            margin-top: 1rem;
+        }
+        
+        @media (max-width: 850px) {
+            body {
+                padding: 1rem;
+            }
+            .layered-grid {
+                grid-template-columns: 1fr;
+                margin: 1rem;
+            }
+            .student-img {
+                width: 170px;
+                height: 170px;
+            }
+            .student-name {
+                font-size: 1.5rem;
+            }
+            .hadith-text {
+                font-size: 1.5rem;
+                line-height: 2;
+            }
+            .hadith-badge {
+                font-size: 1.3rem;
+            }
+        }
+        
+        .navigation-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            text-decoration: none;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff3cf;
+            background: linear-gradient(135deg, #b8963f, #e5c46c);
+            border: 1px solid #cfb053;
+            box-shadow: 5px 5px 0 #1e2a15;
+            transition: 0.3s;
+        }
+        
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 8px 8px 0 #1e2a15;
+        }
+        
+        .next-btn {
+            background: linear-gradient(135deg, #3f7b2a, #7fcf5a);
+        }
+        
+        .prev-btn {
+            background: linear-gradient(135deg, #7b2a2a, #cf5a5a);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hadith-container">
+        <!-- الهيدر -->
+        <div class="gold-header">
+            <div class="logo-wrap">
+                <img class="logo-icon" src="https://iili.io/q7lkql4.png" alt="شعار المدرسة" onerror="this.src='https://via.placeholder.com/85?text=شعار'">
+                <div class="school-name">مدرسة المعالي الإبداعية الأهلية</div>
+            </div>
+            <div class="teacher-card">
+                <img class="teacher-avatar" src="https://iili.io/qkER4yX.jpg" alt="المعلم محمد رضا" onerror="this.src='https://via.placeholder.com/60?text=MR'">
+                <span class="teacher-name">🍃 الأستاذ: محمد رضا</span>
+            </div>
+        </div>
+
+        <!-- عنوان الفقرة -->
+        <div class="section-title">
+            <div class="hadith-badge">📜 فقرة الحديث الشريف 📜</div>
+            <div style="color:#c2a15b; margin-top:0.4rem;">عن رسول الله ﷺ</div>
+        </div>
+
+        <!-- المحتوى الرئيسي -->
+        <div class="layered-grid">
+            <!-- بطاقة الطالب خالد مطلق السبيعي -->
+            <div class="student-card">
+                <img class="student-img" src="https://iili.io/q7m7zSn.jpg" alt="خالد مطلق السبيعي" onerror="this.src='https://via.placeholder.com/230?text=خالد'">
+                <div class="student-name">خالد مطلق السبيعي</div>
+                <div class="student-role">🎙️ راوي فقرة الحديث الشريف - الصف الأول الابتدائي</div>
+            </div>
+
+            <!-- نص الحديث بخط عملاق -->
+            <div class="hadith-box">
+                <div class="hadith-text">
+                    <p>عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُ، قَالَ:</p>
+                    <p>قَالَ رَسُولُ اللَّهِ ﷺ:<br> "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا،<br> سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ"</p>
+                    <div class="reference">📚 رواه مسلم | رقم 27</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-gold">
+            <p>✨ إذاعة الطالب خالد مطلق السبيعي - بإشراف المعلم محمد رضا - مدرسة المعالي الإبداعية ✨</p>
+            <p>اللهم انفعنا بما علمتنا</p>
+        </div>
+        <div class="navigation-buttons">
+            <a href="يزيد سمير الثبيتي 4.html" class="nav-btn next-btn">➡️الفقرة التالية</a>
+            <a href="رواد خالد الحارثي 2.html" class="nav-btn prev-btn"> الفقرة السابقة⬅️ </a>
+        </div>
+    </div>
+
+    <script>
+        // إصلاح الصور
+        const imgs = document.querySelectorAll('img');
+        imgs.forEach(img => {
+            img.onerror = function() {
+                if (!this.dataset.err) {
+                    this.dataset.err = 'true';
+                    this.src = 'https://via.placeholder.com/200?text=صورة';
+                }
+            };
+        });
+    </script>
+</body>
+
+</html>

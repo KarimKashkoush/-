@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>إذاعة مشعل - تصميم عصري | مدرسة المعالي</title>
+    <style>
+        @font-face {
+            font-family: 'M-SABER';
+            src: local('M-SABER'), local('M SABER'), local('M_SABER');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-shadow: none !important;
+        }
+        
+        body {
+            font-family: 'M-SABER', 'Tajawal', 'Cairo', 'Amiri', 'Noto Naskh Arabic', sans-serif;
+            background: linear-gradient(145deg, #0c1109 0%, #030503 100%);
+            min-height: 100vh;
+            padding: 1.8rem;
+        }
+        /* حاوية رئيسية عصرية */
+        
+        .modern-wrapper {
+            max-width: 1300px;
+            margin: 0 auto;
+            background: #0f130c;
+            border-radius: 80px;
+            overflow: hidden;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            border: 1px solid #3e5534;
+        }
+        /* هيدر بسيط بألوان داكنة */
+        
+        .dark-header {
+            background: #080d06;
+            padding: 1rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 2px solid #5b7c47;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .logo {
+            height: 80px;
+            width: auto;
+            background: #fdf5e6;
+            border-radius: 30px;
+            padding: 5px;
+        }
+        
+        .school-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            background: #1f2a17;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            color: #f5ffdf;
+        }
+        
+        .teacher-block {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: #1f2a17;
+            padding: 0.3rem 1.2rem;
+            border-radius: 60px;
+        }
+        
+        .teacher-pic {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #9bc96e;
+        }
+        
+        .teacher-label {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #eaffcf;
+        }
+        /* عنوان الإذاعة */
+        
+        .broadcast-head {
+            text-align: center;
+            margin: 2rem 0 1rem;
+        }
+        
+        .big-badge {
+            font-size: 2.5rem;
+            font-weight: 900;
+            background: #1a2a12;
+            display: inline-block;
+            padding: 0.3rem 2rem;
+            border-radius: 80px;
+            color: #ffe0a3;
+            letter-spacing: 1px;
+        }
+        /* بطاقة الطالب - تصميم دائري واسم بارز */
+        
+        .student-hero {
+            background: #0b1208;
+            margin: 1.2rem 2rem;
+            padding: 2rem;
+            border-radius: 70px;
+            text-align: center;
+            border: 1px solid #608a48;
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+        }
+        
+        .student-photo {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #c2a15b;
+            background: #fff4e0;
+            margin-bottom: 1rem;
+        }
+        
+        .student-name-large {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #fdebbc;
+            background: #2b3e21;
+            display: inline-block;
+            padding: 0.2rem 2rem;
+            border-radius: 90px;
+            margin-top: 0.3rem;
+        }
+        
+        .student-class {
+            font-size: 1.2rem;
+            color: #bbdf96;
+            margin-top: 0.7rem;
+        }
+        /* منطقة النص الإذاعي - خط عملاق جداً */
+        
+        .script-modern {
+            margin: 1rem 2rem 2rem;
+            background: #0a1007;
+            border-radius: 65px;
+            padding: 2rem;
+            border: 1px solid #608a48;
+        }
+        
+        .script-text {
+            font-size: 2.3rem;
+            /* حجم كبير جداً (ضعفين ونصف تقريباً) */
+            line-height: 2.4;
+            color: #fff6e5;
+            font-weight: 500;
+            text-align: justify;
+        }
+        /* تكبير إضافي للشاشات الكبيرة */
+        
+        @media (min-width: 1400px) {
+            .script-text {
+                font-size: 2.9rem;
+            }
+        }
+        
+        @media (min-width: 1700px) {
+            .script-text {
+                font-size: 3.3rem;
+            }
+        }
+        
+        .script-text p {
+            margin-bottom: 1.6rem;
+        }
+        /* تذييل أنيق */
+        
+        .footer-remark {
+            background: #080d06;
+            text-align: center;
+            padding: 1rem;
+            font-size: 1rem;
+            color: #b9dc97;
+            border-top: 1px solid #3e6132;
+            margin-top: 0.5rem;
+        }
+        /* استجابة للشاشات الصغيرة */
+        
+        @media (max-width: 750px) {
+            body {
+                padding: 0.8rem;
+            }
+            .student-photo {
+                width: 160px;
+                height: 160px;
+            }
+            .student-name-large {
+                font-size: 1.8rem;
+            }
+            .script-text {
+                font-size: 1.5rem;
+                line-height: 1.8;
+            }
+            .big-badge {
+                font-size: 1.5rem;
+            }
+            .dark-header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        
+        .navigation-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            text-decoration: none;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff3cf;
+            background: linear-gradient(135deg, #b8963f, #e5c46c);
+            border: 1px solid #cfb053;
+            box-shadow: 5px 5px 0 #1e2a15;
+            transition: 0.3s;
+        }
+        
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 8px 8px 0 #1e2a15;
+        }
+        
+        .next-btn {
+            background: linear-gradient(135deg, #3f7b2a, #7fcf5a);
+        }
+        
+        .prev-btn {
+            background: linear-gradient(135deg, #7b2a2a, #cf5a5a);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="modern-wrapper">
+        <!-- الهيدر -->
+        <div class="dark-header">
+            <div class="brand">
+                <img class="logo" src="https://iili.io/q7lkql4.png" alt="شعار المدرسة" onerror="this.src='https://via.placeholder.com/80?text=شعار'">
+                <div class="school-title">مدرسة المعالي الإبداعية الأهلية</div>
+            </div>
+            <div class="teacher-block">
+                <img class="teacher-pic" src="https://iili.io/qkER4yX.jpg" alt="المعلم محمد رضا" onerror="this.src='https://via.placeholder.com/60?text=MR'">
+                <span class="teacher-label">🍃 الأستاذ: محمد رضا</span>
+            </div>
+        </div>
+
+        <!-- عنوان الإذاعة -->
+        <div class="broadcast-head">
+            <div class="big-badge">🎙️ إذاعة الصف الأول الابتدائي 🎙️</div>
+            <div style="color:#b0d28c; margin-top:0.4rem;">العام ١٤٤٧ هـ | معلمينا الكرام</div>
+        </div>
+
+        <!-- بطاقة الطالب مشعل -->
+        <div class="student-hero">
+            <img class="student-photo" src="https://iili.io/q7mm9jV.jpg" alt="مشعل شاكر النفيعي" onerror="this.src='https://via.placeholder.com/250?text=مشعل'">
+            <div class="student-name-large">مشعل شاكر النفيعي</div>
+            <div class="student-class">🎤 مقدم الإذاعة الرئيسي - الصف الأول الابتدائي</div>
+        </div>
+
+        <!-- النص الإذاعي بخط عملاق -->
+        <div class="script-modern">
+            <div class="script-text">
+                <p>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ،<br> الْحَمْدُ لِلَّهِ الَّذِي أَنْعَمَ عَلَيْنَا بِنِعْمَةِ الْعِلْمِ وَالْبَيَانِ، وَجَعَلَ الْقِرَاءَةَ مِفْتَاحًا لِكُلِّ مَعْرِفَةٍ وَإِتْقَانٍ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى نَبِيِّنَا مُحَمَّدٍ
+                    ﷺ، أَفْصَحُ مَنْ نَطَقَ وَأَبْلَغُ مَنْ بَلَّغَ.</p>
+                <p>سَعَادَةُ الْمُدِيرِ الْعَامِّ لِمَدَارِسِ الْمَعَالِي الْإِبْدَاعِيَّةِ الأهلية الدُّكْتُور / عَايِضُ الثَّبِيتِي ، سَعَادَةُ الْمُشْرِفِ الْعَامِّ ، الْأُسْتَاذُ / مُعِيضُ الثَّبِيتِي، مُدِيرُنَا الْفَاضِلُ، الْأُسْتَاذُ عَبْدُاللَّهِ
+                    الصَّوَاطُ ، مُعَلِّمِينَا الْكِرَامُ، ضُيُوفُنَا الْكِرَامُ، كَوْكَبَةُ حَفْلِنَا، أَوْلِيَاءُ أُمُورِ أَبْنَائِنَا الطُّلَّابِ، زُمَلَائِي الطُّلَّابَ… السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.</p>
+                <p>أَقِفُ أَمَامَكُمْ الْيَوْمَ وَأَنَا أَسْتَشْعِرُ فَضْلَ مَا تَعَلَّمْنَاهُ مِنْ مَهَارَاتِ الْقِرَاءَةِ الصَّحِيحَةِ ، وَحُسْنِ الْإِلْقَاءِ ، وَسَلَامَةِ اللُّغَةِ. فَالْقِرَاءَةُ الْوَاضِحَةُ تُظْهِرُ الْفَهْمَ، وَالصَّوْتُ الْمُعَبِّرُ
+                    يَعْكِسُ الثِّقَةَ، والتَّقْدِيمُ الْمُتْقَنُ يَدُلُّ عَلَى تَمَكُّنٍ وَاعٍ. وَإِذَاعَتُنَا الْيَوْمَ هِيَ ثَمَرَةُ تَعَلُّمٍ وَتَدْرِيبٍ، نُقَدِّمُهَا بِقُلُوبٍ وَاثِقَةٍ وَأَلْسِنَةٍ فَصِيحَةٍ، رَاجِينَ أَنْ تَنَالَ اسْتِحْسَانَكُمْ
+                    وَرِضَاكُمْ.
+                </p>
+                <p>✨ والسلام عليكم ورحمة الله وبركاته ✨</p>
+            </div>
+        </div>
+
+        <div class="footer-remark">
+            <p>🌟 إذاعة الطالب مشعل شاكر النفيعي - بإشراف المعلم محمد رضا - مدرسة المعالي الإبداعية الأهلية 🌟</p>
+            <p>شكراً لحسن متابعتكم</p>
+        </div>
+
+        <div class="navigation-buttons">
+            <a href="رواد خالد الحارثي 2.html" class="nav-btn next-btn">➡️الفقرة التالية</a>
+            <a href="index.html" class="nav-btn prev-btn">الرئيسية</a>
+        </div>
+    </div>
+
+    <script>
+        // معالجة أخطاء الصور
+        const images = document.querySelectorAll('img');
+        images.forEach(img => {
+            img.onerror = function() {
+                if (!this.dataset.fixed) {
+                    this.dataset.fixed = 'true';
+                    this.src = 'https://via.placeholder.com/200?text=صورة';
+                }
+            };
+        });
+    </script>
+</body>
+
+</html>

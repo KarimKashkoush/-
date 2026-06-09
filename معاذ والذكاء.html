@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>كلمة عن الذكاء الاصطناعي - الطالب معاذ الحصيمي | مدرسة المعالي</title>
+    <!-- خط M-SABER -->
+    <style>
+        @font-face {
+            font-family: 'M-SABER';
+            src: local('M-SABER'), local('M SABER'), local('M_SABER');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-shadow: none !important;
+        }
+        
+        body {
+            font-family: 'M-SABER', 'Tajawal', 'Cairo', 'Amiri', 'Noto Naskh Arabic', system-ui, sans-serif;
+            background: #050a04;
+            min-height: 100vh;
+            padding: 2rem;
+            position: relative;
+        }
+        /* خلفية تقنية خفيفة */
+        
+        body::before {
+            content: "🤖 ⚙️ 💡";
+            font-size: 200px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: rgba(30, 100, 150, 0.03);
+            pointer-events: none;
+            font-family: monospace;
+            z-index: 0;
+            letter-spacing: 25px;
+        }
+        /* حاوية رئيسية */
+        
+        .ai-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            background: #0f150c;
+            border-radius: 70px;
+            overflow: hidden;
+            box-shadow: 0 30px 45px rgba(0, 0, 0, 0.7);
+            border: 1px solid #2d6a8f;
+        }
+        /* هيدر */
+        
+        .header {
+            background: #0a1007;
+            padding: 1rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 3px solid #2d8faa;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .logo {
+            height: 85px;
+            width: auto;
+            background: #fef7e6;
+            border-radius: 28px;
+            padding: 6px;
+            border: 1px solid #c19b4b;
+        }
+        
+        .school-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            background: #1f2a12;
+            padding: 0.3rem 1.2rem;
+            border-radius: 50px;
+            color: #fbe6a7;
+        }
+        
+        .teacher {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: #1f2a12;
+            padding: 0.3rem 1.2rem;
+            border-radius: 60px;
+            border: 1px solid #c8983e;
+        }
+        
+        .teacher-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #e5bd6b;
+        }
+        
+        .teacher-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #ffe6b3;
+        }
+        /* عنوان الفقرة */
+        
+        .title-area {
+            text-align: center;
+            margin: 2rem 0 1rem;
+        }
+        
+        .ai-badge {
+            background: #1a3a2c;
+            display: inline-block;
+            padding: 0.4rem 2rem;
+            border-radius: 70px;
+            font-size: 2rem;
+            font-weight: 900;
+            color: #8fd6ff;
+            border: 1px solid #3fa7c4;
+        }
+        /* الشبكة الرئيسية */
+        
+        .main-grid {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 2rem;
+            margin: 1.8rem 2rem;
+        }
+        /* بطاقة الطالب معاذ الحصيمي */
+        
+        .student-card {
+            background: #0e150b;
+            border-radius: 55px;
+            padding: 1.8rem 1rem;
+            text-align: center;
+            border: 1px solid #2d8faa;
+            box-shadow: 10px 10px 0 #1a2a1a;
+        }
+        
+        .student-photo {
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #6bc4e0;
+            background: #fffcf0;
+            margin-bottom: 1rem;
+        }
+        
+        .student-fullname {
+            font-size: 2rem;
+            font-weight: 900;
+            background: #2a3d1c;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 50px;
+            color: #fff3cf;
+            margin-top: 0.5rem;
+        }
+        
+        .student-role {
+            margin-top: 0.6rem;
+            color: #8fcfeb;
+            font-size: 1rem;
+        }
+        /* حاوية النص (خط عملاق) */
+        
+        .ai-box {
+            background: #0b1208;
+            border-radius: 55px;
+            padding: 2rem;
+            border: 1px solid #3fa7c4;
+            box-shadow: inset 0 0 0 2px #1a3a2c, 10px 10px 0 #1a2a1a;
+        }
+        
+        .ai-text {
+            font-size: 2rem;
+            line-height: 2.6;
+            color: #fff8e7;
+            font-weight: 600;
+        }
+        
+        @media (min-width: 1300px) {
+            .ai-text {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (min-width: 1600px) {
+            .ai-text {
+                font-size: 3rem;
+            }
+        }
+        
+        .ai-text p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .highlight {
+            color: #8fd6ff;
+            font-weight: 900;
+        }
+        
+        .ref-footer {
+            margin-top: 1.5rem;
+            font-size: 1.2rem;
+            color: #8fcfeb;
+            text-align: left;
+            border-top: 1px dashed #3fa7c4;
+            padding-top: 1rem;
+        }
+        /* تذييل */
+        
+        .footer {
+            background: #0b1007;
+            text-align: center;
+            padding: 1rem;
+            font-size: 1rem;
+            color: #8fcfeb;
+            border-top: 1px solid #2d6a8f;
+            margin-top: 1rem;
+        }
+        
+        @media (max-width: 850px) {
+            body {
+                padding: 1rem;
+            }
+            .main-grid {
+                grid-template-columns: 1fr;
+                margin: 1rem;
+            }
+            .student-photo {
+                width: 180px;
+                height: 180px;
+            }
+            .student-fullname {
+                font-size: 1.5rem;
+            }
+            .ai-text {
+                font-size: 1.4rem;
+                line-height: 2;
+            }
+            .ai-badge {
+                font-size: 1.3rem;
+            }
+        }
+        
+        .navigation-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            text-decoration: none;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff3cf;
+            background: linear-gradient(135deg, #b8963f, #e5c46c);
+            border: 1px solid #cfb053;
+            box-shadow: 5px 5px 0 #1e2a15;
+            transition: 0.3s;
+        }
+        
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 8px 8px 0 #1e2a15;
+        }
+        
+        .next-btn {
+            background: linear-gradient(135deg, #3f7b2a, #7fcf5a);
+        }
+        
+        .prev-btn {
+            background: linear-gradient(135deg, #7b2a2a, #cf5a5a);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="ai-container">
+        <!-- الهيدر -->
+        <div class="header">
+            <div class="brand">
+                <img class="logo" src="https://iili.io/q7lkql4.png" alt="شعار المدرسة" onerror="this.src='https://via.placeholder.com/85?text=شعار'">
+                <div class="school-name">مدرسة المعالي الإبداعية الأهلية</div>
+            </div>
+            <div class="teacher">
+                <img class="teacher-img" src="https://iili.io/qkER4yX.jpg" alt="المعلم محمد رضا" onerror="this.src='https://via.placeholder.com/60?text=MR'">
+                <span class="teacher-name">🍃 الأستاذ: محمد رضا</span>
+            </div>
+        </div>
+
+        <!-- عنوان الفقرة -->
+        <div class="title-area">
+            <div class="ai-badge">🤖 كَلِمَةٌ عَنِ الذَّكَاءِ الاِصْطِنَاعِيِّ 🤖</div>
+            <div style="color:#8fd6ff; margin-top:0.4rem;">"وَمَا أُوتِيتُمْ مِنَ الْعِلْمِ إِلَّا قَلِيلًا"</div>
+        </div>
+
+        <!-- المحتوى الرئيسي -->
+        <div class="main-grid">
+            <!-- بطاقة الطالب معاذ خضر سليمان الحصيمي -->
+            <div class="student-card">
+                <img class="student-photo" src="https://iili.io/qkQLAW7.jpg" alt="معاذ خضر سليمان الحصيمي" onerror="this.src='https://via.placeholder.com/240?text=معاذ'">
+                <div class="student-fullname">مُعَاذُ خَضِرٍ سُلَيْمَانَ الْحُصَيْمِيُّ</div>
+                <div class="student-role">🎤 مُقَدِّمُ كَلِمَةِ الذَّكَاءِ الاِصْطِنَاعِيِّ - الصَّفُّ الأَوَّلُ الاِبْتِدَائِيُّ</div>
+            </div>
+
+            <!-- نص الذكاء الاصطناعي مع التشكيل الكامل -->
+            <div class="ai-box">
+                <div class="ai-text">
+                    <p>الذَّكَاءُ الاِصْطِنَاعِيُّ هُوَ أَحَدُ فُرُوعِ عُلُومِ الْحَاسُوبِ، يَهْدِفُ إِلَى تَصْمِيمِ أَنْظِمَةٍ قَادِرَةٍ عَلَى مُحَاكَاةِ ذَكَاءِ الإِنْسَانِ، مِثْلَ التَّعَلُّمِ، وَالِاسْتِنْتَاجِ، وَحَلِّ الْمُشْكِلَاتِ، وَاتِّخَاذِ الْقَرَارِ.
+                        يَعْتَمِدُ عَلَى تَقَنِيَّاتٍ مُتَعَدِّدَةٍ كَالتَّعَلُّمِ الآلِيِّ وَمُعَالَجَةِ اللُّغَةِ الطَّبِيعِيَّةِ وَالرُّؤْيَةِ الْحَاسُوبِيَّةِ.</p>
+                    <p>تَتَعَدَّدُ فَوَائِدُ الذَّكَاءِ الاِصْطِنَاعِيِّ؛ فَهُوَ يُسْهِمُ فِي تَسْرِيعِ إِنْجَازِ الأَعْمَالِ بِدِقَّةٍ عَالِيَةٍ، وَتَقْلِيلِ الأَخْطَاءِ الْبَشَرِيَّةِ، وَتَحْلِيلِ كَمِّيَّاتٍ ضَخْمَةٍ مِنَ الْبَيَانَاتِ فِي وَقْتٍ قَصِيرٍ،
+                        كَمَا يُسَاعِدُ فِي تَحْسِينِ جَوْدَةِ الْحَيَاةِ وَتَوْفِيرِ الْوَقْتِ وَالْجُهْدِ فِي مُخْتَلِفِ الْمَجَالَاتِ.</p>
+                    <p>أَمَّا تَطْبِيقَاتُهُ فَهِيَ وَاسِعَةٌ وَمُتَنَوِّعَةٌ؛ فَفِي التَّعْلِيمِ يُسْتَخْدَمُ فِي التَّعَلُّمِ الذَّكِيِّ وَتَخْصِيصِ الْمُحْتَوَى لِلطُّلَّابِ، وَفِي الطِّبِّ يُسَاعِدُ فِي تَشْخِيصِ الأَمْرَاضِ وَاكْتِشَافِ الأَدْوِيَةِ،
+                        وَفِي الصِّنَاعَةِ يُسْهِمُ فِي الأَتْمَتَةِ وَتَحْسِينِ الإِنْتَاجِ، كَمَا يَدْخُلُ فِي حَيَاتِنَا الْيَوْمِيَّةِ مِنْ خِلَالِ الْمُسَاعِدَاتِ الذَّكِيَّةِ، وَأَنْظِمَةِ التَّوْصِيَةِ، وَالسَّيَّارَاتِ ذَاتِيَةِ الْقِيَادَةِ.</p>
+                    <div class="ref-footer">📚 كَلِمَةُ الذَّكَاءِ الاِصْطِنَاعِيِّ | مَعْلُومَاتٌ تَقَنِيَّةٌ</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>✨ إِذَاعَةُ الطَّالِبِ مُعَاذِ خَضِرٍ الْحُصَيْمِيِّ - بِإِشْرَافِ الْمُعَلِّمِ مُحَمَّدِ رِضَا - مَدْرَسَةُ الْمَعَالِي الإِبْدَاعِيَّةِ الأَهْلِيَّةِ ✨</p>
+            <p>اللَّهُمَّ زِدْنَا عِلْمًا نَافِعًا</p>
+        </div>
+
+        <div class="navigation-buttons">
+            <a href="مفرج سعد العجمي 5.html" class="nav-btn next-btn">➡️الفقرة التالية</a>
+            <a href="يزيد سمير الثبيتي 4.html" class="nav-btn prev-btn">  الفقرة السابقة⬅️ </a>
+        </div>
+    </div>
+
+    <script>
+        // معالجة أخطاء الصور
+        const images = document.querySelectorAll('img');
+        images.forEach(img => {
+            img.onerror = function() {
+                if (!this.dataset.fixed) {
+                    this.dataset.fixed = 'true';
+                    this.src = 'https://via.placeholder.com/200?text=صورة';
+                }
+            };
+        });
+    </script>
+</body>
+
+</html>

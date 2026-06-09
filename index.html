@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+      <meta charset="UTF-8">
+      <title>مدارس المعالي الابتدائية الأهلية</title>
+
+      <style>
+            @font-face {
+                  font-family: 'M-SABER';
+                  src: local('M-SABER'), local('M SABER'), local('M_SABER');
+                  font-weight: normal;
+                  font-style: normal;
+                  font-display: swap;
+            }
+
+            * {
+                  margin: 0;
+                  padding: 0;
+                  box-sizing: border-box;
+            }
+
+            body {
+                  font-family: 'M-SABER', 'Tajawal', 'Cairo', 'Amiri', 'Noto Naskh Arabic', system-ui, sans-serif;
+
+                  background: #060b04;
+                  padding: 2rem;
+            }
+
+            body::before {
+                  content: "🧠 💧 ⚽";
+                  font-size: 200px;
+                  position: fixed;
+                  bottom: 0;
+                  left: 0;
+                  right: 0;
+                  text-align: center;
+                  color: rgba(80, 100, 40, 0.03);
+                  z-index: 0;
+            }
+
+            /* container */
+            .main-container {
+                  max-width: 1400px;
+                  margin: auto;
+                  background: #0f150c;
+                  border-radius: 60px;
+                  border: 1px solid #b8984b;
+                  box-shadow: 0 30px 45px rgba(0, 0, 0, 0.7);
+                  overflow: hidden;
+                  position: relative;
+                  z-index: 2;
+            }
+
+            /* header */
+            .header {
+                  background: #0a1007;
+                  padding: 1rem 2rem;
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  border-bottom: 3px solid #cf9f4a;
+            }
+
+            .logo {
+                  height: 80px;
+                  background: #fff8e7;
+                  border-radius: 20px;
+                  padding: 5px;
+            }
+
+            .title {
+                  color: #fbe6a7;
+                  font-weight: bold;
+                  font-size: 1.4rem;
+                  background: #1f2a12;
+                  padding: 0.3rem 1.2rem;
+                  border-radius: 50px;
+            }
+
+            /* teacher */
+            .teacher {
+                  text-align: center;
+                  margin: 2rem 0;
+            }
+
+            .teacher img {
+                  width: 120px;
+                  height: 120px;
+                  border-radius: 50%;
+                  border: 3px solid #e5bd6b;
+            }
+
+            .teacher h2 {
+                  margin-top: 10px;
+                  color: #ffe6b3;
+                  margin-bottom: 20px;
+            }
+
+            /* grid */
+            .container {
+                  display: grid;
+                  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                  gap: 25px;
+                  padding: 2rem;
+            }
+
+            /* card */
+            .card {
+                  background: #0e150b;
+                  border-radius: 40px;
+                  padding: 15px;
+                  text-decoration: none;
+                  color: #fff;
+                  border: 1px solid #c1953a;
+                  box-shadow: 8px 8px 0 #1f2a14;
+                  transition: 0.3s;
+                  text-align: center;
+            }
+
+            .card img {
+                  width: 100%;
+                  height: 160px;
+                  object-fit: cover;
+                  border-radius: 25px;
+                  border: 3px solid #eecd8a;
+                  margin-bottom: 10px;
+            }
+
+            .card h3 {
+                  font-size: 1.5rem;
+                  font-weight: bold;
+                  color: #fff3cf;
+                  margin-bottom: 15px;
+            }
+
+            .card:hover {
+                  transform: translateY(-10px) scale(1.03);
+                  box-shadow: 12px 12px 0 #1f2a14;
+            }
+
+            .card:hover img {
+                  transform: scale(1.05);
+            }
+
+            @media(max-width: 768px) {
+                  body {
+                        padding: 1rem;
+                  }
+            }
+      </style>
+</head>
+
+<body>
+
+      <div class="main-container">
+
+            <!-- Header -->
+            <div class="header">
+                  <img src="https://iili.io/q7lkql4.png" class="logo">
+                  <div class="title">مدارس المعالي الابتدائية الأهلية</div>
+            </div>
+
+            <!-- Teacher -->
+            <div class="teacher">
+                  <h2> الفقرات الإذاعية لأبطال الصف الأول الابتدائي للعام ١٤٤٧ هـ </h2>
+                  <img src="https://iili.io/qkER4yX.jpg">
+                  <h2>🍃 الأستاذ / محمد رضـــا</h2>
+            </div>
+
+            <!-- Students -->
+            <div class="container">
+                  <a href="مشعل شاكر النفيعي.html" class="card"> <img src="https://iili.io/q7mm9jV.jpg">
+                        <h3>مشعل شاكر النفيعي</h3>
+                        <p>مقدم الإذاعة الرئيسي</p>
+                  </a>
+                  <a href="رواد خالد الحارثي 2.html" class="card"> <img src="https://iili.io/q7mEqe1.jpg">
+                        <h3>رواد خالد الحارثي</h3>
+                        <p>فَقْرَةُ القرآن الكريم</p>
+                  </a>
+                  <a href="خالد مطلق السبيعي 3.html" class="card"> <img src="https://iili.io/q7m7zSn.jpg">
+                        <h3>خالد مطلق السبيعي</h3>
+                        <p>فَقْرَةُ الحديث الشريف</p>
+                  </a>
+                  <a href="يزيد سمير الثبيتي 4.html" class="card"> <img src="https://iili.io/qeD0Qg1.jpg">
+                        <h3>يزيد سمير منيع الله الثبيتي</h3>
+                        <p>فَقْرَةُ الدعاء</p>
+                  </a>
+                  <a href="معاذ والذكاء.html" class="card"> <img src="https://iili.io/qkQLAW7.jpg">
+                        <h3>معاذ خضر سليمان الحصيمي</h3>
+                        <p>كَلِمَةٌ عَنِ الذَّكَاءِ الاِصْطِنَاعِيِّ</p>
+                  </a>
+                  <a href="مفرج سعد العجمي 5.html" class="card"> <img src="https://iili.io/q7pFxta.jpg">
+                        <h3>مفرج سعد العجمي</h3>
+                        <p>فَقْرَةُ حكمة اليوم</p>
+                  </a>
+                  <a href="بندر نايف الثبيتي 6.html" class="card"> <img src="https://iili.io/q7mx5Rp.jpg">
+                        <h3>بندر نايف الثبيتي</h3>
+                        <p>فَقْرَةُ هَلْ تَعْلَمُ؟</p>
+                  </a>
+                  <a href="هتان محمد عيد العصيمي 7.html" class="card"> <img src="https://iili.io/q7poNrG.jpg">
+                        <h3>هتان محمد عيد العصيمي</h3>
+                        <p>فَقْرَةُ كلمة الصباح</p>
+                  </a>
+                  <a href="كنان عبدالرحمن القرشي 8.html" class="card"> <img src="https://iili.io/qO4gf5l.jpg">
+                        <h3>كنان عبدالرحمن القرشي</h3>
+                        <p>فَقْرَةُ الانْضِبَاطِ وَالِانْتِظَامِ</p>
+                  </a>
+                  <a href="عزام حسن القرشي 9.html" class="card"> <img src="https://iili.io/q7mSmFI.jpg">
+                        <h3>عزام حسن القرشي</h3>
+                        <p>فَقْرَةُ كَلِمَةٌ عَنِ الْوَطَنِ</p>
+                  </a>
+                  <a href="سعود رعد النفيعي 10.html" class="card"> <img src="https://iili.io/q7bglGp.jpg">
+                        <h3>سعود رعد النفيعي</h3>
+                        <p>فَقْرَةُ مَعْلُومَةٌ عِلْمِيَّةٌ</p>
+                  </a>
+                  <a href="فيصل بدر الحارثي 11.html" class="card"> <img src="https://iili.io/q7mHa4t.jpg">
+                        <h3>فيصل بدر الحارثي</h3>
+                        <p>فَقْرَةُ نَصَائِحُ تَرْبَوِيَّةٌ</p>
+                  </a>
+                  <a href="معاذ الحصيمي 12.html" class="card"> <img src="https://iili.io/qkQLAW7.jpg">
+                        <h3>معاذ خضر سليمان الحصيمي</h3>
+                        <p>فَقْرَةُ الْمُسَابَقَةِ</p>
+                  </a>
+                  <a href="محمد مسفر السبيعي 13.html" class="card"> <img src="https://iili.io/q7mibzF.jpg">
+                        <h3>محمد مسفر السبيعي</h3>
+                        <p>فَقْرَةُ الْقَصِيدَةُ الشِّعْرِيَّةُ</p>
+                  </a>
+                  <a href="مفرج العجمي  الربوت الصغير.html" class="card"> <img src="https://iili.io/q7pFxta.jpg">
+                        <h3>مفرج سعد العجمي</h3>
+                        <p>فَقْرَةُ الرُّوبُوتِ الصَّغِيرِ</p>
+                  </a>
+                  <a href="أمير مسلم القرشي 14.html" class="card"> <img src="https://iili.io/qO460L7.jpg">
+                        <h3>أمير مسلم القرشي</h3>
+                        <p>خَاتِمَةُ الْبَرْنَامَجِ الْإِذَاعِيِّ</p>
+                  </a>
+            </div>
+      </div>
+
+</body>
+
+</html>

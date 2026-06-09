@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>فقرة الدعاء - الطالب يزيد سمير | مدرسة المعالي</title>
+    <!-- خط M-SABER -->
+    <style>
+        @font-face {
+            font-family: 'M-SABER';
+            src: local('M-SABER'), local('M SABER'), local('M_SABER');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-shadow: none !important;
+        }
+        
+        body {
+            font-family: 'M-SABER', 'Tajawal', 'Cairo', 'Amiri', 'Noto Naskh Arabic', system-ui, sans-serif;
+            background: #0b1107;
+            min-height: 100vh;
+            padding: 2rem;
+            position: relative;
+        }
+        /* خلفية نورانية خفيفة */
+        
+        body::before {
+            content: "🤲 آمين";
+            font-size: 220px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: rgba(190, 160, 80, 0.03);
+            pointer-events: none;
+            font-family: 'Amiri', serif;
+            z-index: 0;
+            letter-spacing: 15px;
+        }
+        /* حاوية رئيسية بتصميم كروت شفافة داكنة */
+        
+        .dua-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            background: #0f150c;
+            border-radius: 70px;
+            overflow: hidden;
+            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+            border: 1px solid #9e884b;
+        }
+        /* هيدر بتدرج ذهبي داكن */
+        
+        .prayer-header {
+            background: #0a1007;
+            padding: 1rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 3px solid #dbb34c;
+        }
+        
+        .brand-area {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .school-logo {
+            height: 85px;
+            width: auto;
+            background: #fef7e6;
+            border-radius: 30px;
+            padding: 6px;
+            border: 1px solid #c6a156;
+        }
+        
+        .school-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            background: #1f2a12;
+            padding: 0.3rem 1.2rem;
+            border-radius: 50px;
+            color: #fbe8ae;
+        }
+        
+        .teacher-area {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: #1f2a12;
+            padding: 0.3rem 1.2rem;
+            border-radius: 60px;
+            border: 1px solid #cd9f42;
+        }
+        
+        .teacher-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #e5bd6b;
+        }
+        
+        .teacher-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #ffe6b3;
+        }
+        /* عنوان الفقرة */
+        
+        .section-caption {
+            text-align: center;
+            margin: 2rem 0 1rem;
+        }
+        
+        .dua-badge {
+            background: #2c381f;
+            display: inline-block;
+            padding: 0.4rem 2rem;
+            border-radius: 70px;
+            font-size: 2rem;
+            font-weight: 900;
+            color: #f3d572;
+            border: 1px solid #cfb053;
+            letter-spacing: 1px;
+        }
+        /* شبكة متميزة (صورة الطالب + نص الدعاء) */
+        
+        .spiritual-grid {
+            display: grid;
+            grid-template-columns: 330px 1fr;
+            gap: 2rem;
+            margin: 1.8rem 2rem;
+        }
+        /* بطاقة الطالب يزيد سمير */
+        
+        .student-prayer-card {
+            background: #0e150b;
+            border-radius: 55px;
+            padding: 1.8rem 1rem;
+            text-align: center;
+            border: 1px solid #b88f3f;
+            box-shadow: 12px 12px 0 #1f2a14;
+        }
+        
+        .student-photo {
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #f0cf86;
+            background: #fffcf0;
+            margin-bottom: 1rem;
+        }
+        
+        .student-fullname {
+            font-size: 2rem;
+            font-weight: 900;
+            background: #2a3d1c;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 50px;
+            color: #fff3cf;
+            margin-top: 0.5rem;
+        }
+        
+        .student-desc {
+            margin-top: 0.6rem;
+            color: #e2c280;
+            font-size: 1rem;
+        }
+        /* صندوق الدعاء (خط عملاق) */
+        
+        .dua-box {
+            background: #0b1208;
+            border-radius: 55px;
+            padding: 2rem;
+            border: 1px solid #dbb151;
+            box-shadow: inset 0 0 0 2px #2f3d21, 10px 10px 0 #1e2a15;
+        }
+        
+        .dua-text {
+            font-size: 2.2rem;
+            line-height: 2.6;
+            color: #fff8e7;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        @media (min-width: 1300px) {
+            .dua-text {
+                font-size: 2.8rem;
+            }
+        }
+        
+        @media (min-width: 1600px) {
+            .dua-text {
+                font-size: 3.2rem;
+            }
+        }
+        
+        .dua-text p {
+            margin-bottom: 1.3rem;
+        }
+        
+        .amin-sign {
+            font-size: 2.2rem;
+            color: #ebc470;
+            margin-top: 0.8rem;
+            letter-spacing: 4px;
+        }
+        
+        .dua-ref {
+            margin-top: 1rem;
+            font-size: 1.3rem;
+            color: #cfaa62;
+            border-top: 1px dashed #6f884d;
+            display: inline-block;
+            padding-top: 0.5rem;
+        }
+        /* تذييل */
+        
+        .footer-dua {
+            background: #0b1007;
+            text-align: center;
+            padding: 1rem;
+            font-size: 1rem;
+            color: #cfb069;
+            border-top: 1px solid #7a622c;
+            margin-top: 1rem;
+        }
+        
+        @media (max-width: 850px) {
+            body {
+                padding: 1rem;
+            }
+            .spiritual-grid {
+                grid-template-columns: 1fr;
+                margin: 1rem;
+            }
+            .student-photo {
+                width: 180px;
+                height: 180px;
+            }
+            .student-fullname {
+                font-size: 1.5rem;
+            }
+            .dua-text {
+                font-size: 1.5rem;
+                line-height: 2;
+            }
+            .dua-badge {
+                font-size: 1.3rem;
+            }
+        }
+        
+        .navigation-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            text-decoration: none;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff3cf;
+            background: linear-gradient(135deg, #b8963f, #e5c46c);
+            border: 1px solid #cfb053;
+            box-shadow: 5px 5px 0 #1e2a15;
+            transition: 0.3s;
+        }
+        
+        .nav-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 8px 8px 0 #1e2a15;
+        }
+        
+        .next-btn {
+            background: linear-gradient(135deg, #3f7b2a, #7fcf5a);
+        }
+        
+        .prev-btn {
+            background: linear-gradient(135deg, #7b2a2a, #cf5a5a);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dua-container">
+        <!-- الهيدر -->
+        <div class="prayer-header">
+            <div class="brand-area">
+                <img class="school-logo" src="https://iili.io/q7lkql4.png" alt="شعار مدرسة المعالي" onerror="this.src='https://via.placeholder.com/85?text=شعار'">
+                <div class="school-name">مدرسة المعالي الإبداعية الأهلية</div>
+            </div>
+            <div class="teacher-area">
+                <img class="teacher-img" src="https://iili.io/qkER4yX.jpg" alt="المعلم محمد رضا" onerror="this.src='https://via.placeholder.com/60?text=MR'">
+                <span class="teacher-name">🍃 الأستاذ: محمد رضا</span>
+            </div>
+        </div>
+
+        <!-- عنوان الفقرة -->
+        <div class="section-caption">
+            <div class="dua-badge">🤲 فقرة الدعاء 🤲</div>
+            <div style="color:#c2a15b; margin-top:0.4rem;">"وَقُل رَّبِّ زِدْنِي عِلْمًا"</div>
+        </div>
+
+        <!-- المحتوى الرئيسي -->
+        <div class="spiritual-grid">
+            <!-- بطاقة الطالب يزيد سمير الثبيتي -->
+            <div class="student-prayer-card">
+                <img class="student-photo" src="https://iili.io/qeD0Qg1.jpg" alt="يزيد سمير الثبيتي" onerror="this.src='https://via.placeholder.com/240?text=يزيد'">
+                <div class="student-fullname">يزيد سمير الثبيتي</div>
+                <div class="student-desc">🎤 داعي فقرة الدعاء - الصف الأول الابتدائي</div>
+            </div>
+
+            <!-- نص الدعاء بخط عملاق -->
+            <div class="dua-box">
+                <div class="dua-text">
+                    <p>اللَّهُمَّ بَارِكْ لَنَا فِي أَعْمَارِنَا وَأَوْقَاتِنَا،<br> وَزِدْنَا عِلْمًا نَافِعًا،<br> وَارْزُقْنَا الْإِخْلَاصَ فِي الْقَوْلِ وَالْعَمَلِ،<br> وَاجْعَلْنَا مِنَ النَّاجِحِينَ فِي دُنْيَانَا وَآخِرَتِنَا.</p>
+                    <div class="amin-sign">🤲 آمين 🤲</div>
+                    <div class="dua-ref">📖 الدعاء المأثور | ٢١</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-dua">
+            <p>✨ إذاعة الطالب يزيد سمير الثبيتي - بإشراف المعلم محمد رضا - مدرسة المعالي الإبداعية ✨</p>
+            <p>اللهم تقبل دعاءنا وبارك لنا في أوقاتنا</p>
+        </div>
+
+        <div class="navigation-buttons">
+            <a href="معاذ والذكاء.html" class="nav-btn next-btn">➡️الفقرة التالية</a>
+            <a href="خالد مطلق السبيعي 3.html" class="nav-btn prev-btn"> الفقرة السابقة⬅️ </a>
+        </div>
+    </div>
+
+    <script>
+        // معالجة أخطاء الصور
+        const images = document.querySelectorAll('img');
+        images.forEach(img => {
+            img.onerror = function() {
+                if (!this.dataset.fixed) {
+                    this.dataset.fixed = 'true';
+                    this.src = 'https://via.placeholder.com/200?text=صورة';
+                }
+            };
+        });
+    </script>
+</body>
+
+</html>
